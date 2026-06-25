@@ -1,0 +1,495 @@
+Course Name: Data Analytics Internship
+
+Category: IT & Technology
+
+Duration: 3 Months (90 Days)
+
+Mode: Online
+
+Training Type:
+- Live Interactive Classes
+- Recorded Sessions Available
+- Hands-On Practical Training
+
+Projects:
+1. Sentiment Analysis
+2. Sales Forecasting
+3. Data Visualization Dashboard
+4. Customer Analytics
+
+Skills Covered:
+- Python
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+- SQL
+- Excel
+- Power BI
+- Data Cleaning
+- Data Visualization
+
+Program Highlights:
+- Real-Time Industry Projects
+- Scenario-Based Learning
+- Doubt Clearing Sessions
+- Regular Assessments
+- Mock Interviews
+- Resume Building
+- LinkedIn Profile Optimization
+- Placement Assistance
+- Industry Mentorship
+
+Certificates:
+- Course Completion Certificate
+- Project Completion Certificate
+- Internship Certificate
+- Appreciation Certificate (Top Performers)
+
+Placement Support: Yes
+
+Internship Available: Yes
+
+Performance-Based Stipend: Yes
+
+PPO Opportunity: Yes
+
+Suitable For:
+- Students
+- Freshers
+- Job Seekers
+- Working Professionals
+
+Career Opportunities:
+- Data Analyst
+- Business Analyst
+- Reporting Analyst
+- Data Visualization Analyst
+- Junior Data Scientist
+
+Course Fee: ₹15,000
+
+Seat Reservation Fee: ₹1,000
+
+EMI Available: Yes
+
+Discount:
+10% for Early Registration
+
+
+==================================
+
+Course Name: Data Science
+
+Category: IT & Technology
+
+Duration: 3 Months (90 Days)
+
+Mode: Online
+
+Training Type:
+- Live Interactive Classes
+- Recorded Sessions Available
+- Hands-On Practical Training
+
+Projects:
+1. Customer Churn Prediction
+2. House Price Prediction
+3. Recommendation System
+4. Machine Learning Models
+
+Skills Covered:
+- Python
+- Statistics
+- Machine Learning
+- Data Analysis
+- Data Visualization
+- Pandas
+- NumPy
+- Scikit-Learn
+
+Program Highlights:
+- Real-Time Industry Projects
+- Mock Interviews
+- Resume Building
+- Placement Assistance
+- Industry Mentorship
+
+Certificates:
+- Course Completion Certificate
+- Project Completion Certificate
+- Internship Certificate
+
+Placement Support: Yes
+Internship Available: Yes
+Performance-Based Stipend: Yes
+PPO Opportunity: Yes
+
+Career Opportunities:
+- Data Scientist
+- Machine Learning Engineer
+- Data Analyst
+- AI Engineer
+
+==================================
+
+Course Name: Full Stack Development
+
+Category: IT & Technology
+
+Duration: 3 Months (90 Days)
+
+Mode: Online
+
+Training Type:
+- Live Interactive Classes
+- Recorded Sessions Available
+- Hands-On Practical Training
+
+Projects:
+1. E-Commerce Website
+2. Student Management System
+3. Job Portal
+4. Online Learning Platform
+
+Skills Covered:
+- HTML
+- CSS
+- JavaScript
+- React
+- Node.js
+- Express.js
+- MongoDB
+- Git & GitHub
+
+Program Highlights:
+- Real-Time Industry Projects
+- Mock Interviews
+- Resume Building
+- Placement Assistance
+- Industry Mentorship
+
+Certificates:
+- Course Completion Certificate
+- Project Completion Certificate
+- Internship Certificate
+
+Placement Support: Yes
+Internship Available: Yes
+Performance-Based Stipend: Yes
+PPO Opportunity: Yes
+
+Career Opportunities:
+- Full Stack Developer
+- Frontend Developer
+- Backend Developer
+- Software Engineer
+
+==================================
+
+Course Name: Advanced AI
+
+Category: Artificial Intelligence
+
+Duration: 3 Months (90 Days)
+
+Mode: Online
+
+Training Type:
+- Live Interactive Classes
+- Recorded Sessions Available
+- Hands-On Practical Training
+
+Projects:
+1. AI Chatbot
+2. Resume Analyzer
+3. Document Q&A System
+4. AI Voice Assistant
+
+Skills Covered:
+- Python
+- Machine Learning
+- Deep Learning
+- NLP
+- LLMs
+- Generative AI
+- LangChain
+- Vector Databases
+
+Program Highlights:
+- Real-Time AI Projects
+- Industry Use Cases
+- Mock Interviews
+- Resume Building
+- Placement Assistance
+
+Certificates:
+- Course Completion Certificate
+- Project Completion Certificate
+- Internship Certificate
+
+Placement Support: Yes
+Internship Available: Yes
+Performance-Based Stipend: Yes
+PPO Opportunity: Yes
+
+Career Opportunities:
+- AI Engineer
+- Machine Learning Engineer
+- Generative AI Developer
+- NLP Engineer
+
+==================================
+
+Course Name: Cyber Security
+
+Category: Cyber Security
+
+Duration: 3 Months (90 Days)
+
+Mode: Online
+
+Training Type:
+- Live Interactive Classes
+- Recorded Sessions Available
+- Hands-On Practical Training
+
+Projects:
+1. Vulnerability Assessment
+2. Network Security Analysis
+3. Security Audit
+4. Ethical Hacking Lab
+
+Skills Covered:
+- Networking
+- Linux
+- Ethical Hacking
+- Penetration Testing
+- Web Security
+- Security Tools
+
+Program Highlights:
+- Real-Time Security Labs
+- Mock Interviews
+- Resume Building
+- Placement Assistance
+- Industry Mentorship
+
+Certificates:
+- Course Completion Certificate
+- Project Completion Certificate
+- Internship Certificate
+
+Placement Support: Yes
+Internship Available: Yes
+Performance-Based Stipend: Yes
+PPO Opportunity: Yes
+
+Career Opportunities:
+- Cyber Security Analyst
+- SOC Analyst
+- Ethical Hacker
+- Information Security Analyst
+
+==================================
+
+
+
+==================================
+
+Course Name: Embedded Systems
+
+Category: Electronics & Communication
+
+Duration: 3 Months (90 Days)
+
+Mode: Online
+
+Projects:
+1. Smart Home Automation
+2. IoT Based Monitoring System
+3. Smart Energy Meter
+4. Industrial Automation System
+
+Skills Covered:
+- Embedded C
+- Arduino
+- Raspberry Pi
+- Microcontrollers
+- Sensors & Actuators
+- IoT Fundamentals
+
+Career Opportunities:
+- Embedded Engineer
+- IoT Engineer
+- Hardware Design Engineer
+
+==================================
+
+Course Name: VLSI Design
+
+Category: Electronics
+
+Duration: 3 Months (90 Days)
+
+Mode: Online
+
+Projects:
+1. Digital Circuit Design
+2. FPGA Implementation
+3. ASIC Design Basics
+4. RTL Design Project
+
+Skills Covered:
+- Verilog HDL
+- System Verilog
+- FPGA
+- ASIC Design
+- Digital Electronics
+
+Career Opportunities:
+- VLSI Engineer
+- Design Verification Engineer
+- FPGA Engineer
+
+==================================
+
+Course Name: PCB Design
+
+Category: Electronics
+
+Duration: 3 Months (90 Days)
+
+Mode: Online
+
+Projects:
+1. Power Supply PCB
+2. IoT Device PCB
+3. Sensor Interface Board
+4. Industrial PCB Design
+
+Skills Covered:
+- PCB Layout
+- Circuit Design
+- KiCad
+- Altium Designer
+- Electronic Components
+
+Career Opportunities:
+- PCB Design Engineer
+- Electronics Design Engineer
+
+==================================
+
+Course Name: Industrial IoT
+
+Category: Electronics & Automation
+
+Duration: 3 Months (90 Days)
+
+Mode: Online
+
+Projects:
+1. Smart Agriculture System
+2. Industrial Monitoring Dashboard
+3. Smart Factory Automation
+4. Asset Tracking System
+
+Skills Covered:
+- IoT
+- MQTT
+- Cloud Integration
+- Sensors
+- Embedded Systems
+
+Career Opportunities:
+- IoT Engineer
+- Automation Engineer
+- Embedded Engineer
+
+==================================
+
+Course Name: Robotics & Automation
+
+Category: Electronics & Automation
+
+Duration: 3 Months (90 Days)
+
+Mode: Online
+
+Projects:
+1. Line Following Robot
+2. Obstacle Avoidance Robot
+3. Smart Robotic Arm
+4. Industrial Automation Robot
+
+Skills Covered:
+- Robotics
+- Arduino
+- Sensors
+- Motor Control
+- Automation
+
+Career Opportunities:
+- Robotics Engineer
+- Automation Engineer
+- Embedded Engineer
+
+==================================
+
+==================================
+
+Course Name: Customized Career Development Program
+
+Category: Non-IT Students
+
+Duration: 3 Months (90 Days)
+
+Mode: Online
+
+Suitable For:
+- ECE
+- EEE
+- Mechanical
+- Civil
+- B.Com
+- BBA
+- B.Sc
+- MBA
+- Pharmacy
+- Arts Students
+
+Program Features:
+- Live Interactive Classes
+- Recorded Sessions
+- Real-Time Projects
+- Career Guidance
+- Communication Skills Training
+- Interview Preparation
+- Resume Building
+- LinkedIn Optimization
+- Placement Assistance
+
+Learning Areas:
+- Advanced Excel
+- Power BI
+- Business Analytics
+- Digital Marketing
+- AI Tools for Productivity
+- Communication Skills
+- Corporate Skills
+- Interview Skills
+
+Certificates:
+- Course Completion Certificate
+- Project Completion Certificate
+- Internship Certificate
+
+Placement Support: Yes
+
+Internship Available: Yes
+
+Performance-Based Stipend: Yes
+
+==================================
+

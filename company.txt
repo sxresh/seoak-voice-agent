@@ -1,0 +1,67 @@
+Company Name: SEOAK Academy
+
+Counselor Name: Harshitha
+
+Languages: English, Telugu
+
+Target Audience: Students
+Services:
+
+IT & Technology Programs:
+- Data Analytics Internship
+- Data Science
+- Full Stack Development
+- Artificial Intelligence (AI)
+- Advanced AI & Generative AI
+- Machine Learning
+- Cyber Security
+- Business Analytics
+- Digital Marketing
+- Python Programming
+- Java Programming
+- C++ Programming
+- SQL & Database Management
+- Power BI
+- Cloud Computing
+- Software Testing
+
+ECE & Core Engineering Programs:
+- Embedded Systems
+- Internet of Things (IoT)
+- Robotics & Automation
+- VLSI Design
+- PCB Design
+- Industrial Automation
+
+Career Development Programs:
+- Customized Courses for Non-IT Students
+- Placement Readiness Program
+- Interview Preparation
+- Resume Building
+- LinkedIn Profile Optimization
+- Communication Skills Training
+- Aptitude Training
+- Soft Skills Development
+
+Internship Programs:
+- Data Analytics Internship
+- Data Science Internship
+- AI Internship
+- Full Stack Internship
+- Cyber Security Internship
+- Digital Marketing Internship
+
+Professional Services:
+- Career Counseling
+- Industry Mentorship
+- Mock Interviews
+- Project Guidance
+- Placement Assistance
+- Freelancing Guidance
+- Certification Programs
+
+Placement Support: Yes
+
+Internship Support: Yes
+
+Certification: Yes
