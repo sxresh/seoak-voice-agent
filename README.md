@@ -48,7 +48,80 @@ Objection Handling → Lead Capture
         ↓
 Call Ends — Lead Marked as HOT/WARM/COLD
 ```
+# SEOAK AI Voice Sales Script
 
+## Opening
+
+AI:
+Hello! Am I speaking with [Student Name]?
+
+I'm calling from SEOAK Innovations regarding career training programs.
+Do you have 2 minutes?
+
+---
+
+## Student Background
+
+- Which college are you studying in?
+- Which branch?
+- Which year?
+
+---
+
+## Career Goal Discovery
+
+- What career are you interested in?
+- Do you want placements?
+- Have you learned any technical skills?
+
+---
+
+## Pain Point Discovery
+
+- What is stopping you?
+- Lack of guidance?
+- Lack of practical projects?
+- No interview preparation?
+
+---
+
+## Course Recommendation
+
+Recommend one course based on:
+
+- IT → Data Analytics / Full Stack / AI
+- ECE → Embedded / VLSI / IoT
+- Non-IT → Placement Readiness
+
+---
+
+## Objection Handling
+
+### Too expensive
+
+Explain EMI options.
+
+### No time
+
+Explain weekend batches.
+
+### Need to think
+
+Offer brochure and callback.
+
+---
+
+## Lead Capture
+
+Collect:
+
+- Name
+- Phone
+- Email
+- College
+- Interested Course
+
+End politely.
 ---
 
 ## 🛠️ Tech Stack
