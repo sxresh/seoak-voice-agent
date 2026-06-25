@@ -31,11 +31,9 @@ This voice agent automatically calls students and:
 ## 🧠 How It Works
 
 ```
-## 🧧 How It Works
+## Agent Conversation Flow
 
-<p align="center">
-  <img src="./seoak_voice_agent_flow.svg" alt="SEOAK AI Voice Agent Flow" width="900">
-</p>
+![SEOAK Voice Agent Flow](./seoak_voice_agent_flow.svg)
 Outbound Call Triggered
         ↓
 Retell AI Voice Agent Picks Up
