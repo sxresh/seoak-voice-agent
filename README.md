@@ -48,7 +48,7 @@ Objection Handling → Lead Capture
         ↓
 Call Ends — Lead Marked as HOT/WARM/COLD
 ```
-# SEOAK AI Voice Sales Script
+## SEOAK AI Voice Sales Script
 
 ## Opening
 
