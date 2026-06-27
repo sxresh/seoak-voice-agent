@@ -11,7 +11,7 @@
 
 ## 📽️ Demo Video
 
-🎬 **[Watch Demo on Google Drive](#)** ← *(paste your Google Drive link here)*
+🎬 **[Watch Demo on Google Drive](#)**
 
 ---
 
